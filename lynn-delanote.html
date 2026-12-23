@@ -3,6 +3,8 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="theme-color" content="#f6fafc" media="(prefers-color-scheme: light)"/>
+    <meta name="theme-color" content="#06151f" media="(prefers-color-scheme: dark)"/>
     <meta
             name="description"
             content="Lynn Delanote is freelance preventieadviseur niveau 2 bij Jelma in Torhout. Praktisch preventieadvies voor bedrijven in West- en Oost-Vlaanderen."
@@ -116,19 +118,24 @@
     </script>
 </head>
 <body>
+<a class="skip-link" href="#top">Ga naar inhoud</a>
+
 <header class="site-header">
     <nav class="nav" aria-label="Hoofdnavigatie">
         <a class="brand" href="index.html" aria-label="Jelma startpagina">
             <picture>
                 <source
-                        srcset="logo-320.webp 320w, logo-640.webp 640w"
-                        sizes="(max-width: 880px) 128px, 152px"
-                        type="image/webp"
+                        media="(prefers-color-scheme: dark)"
+                        srcset="logo-dark-320.png 320w, logo-dark-640.png 640w"
+                        sizes="100px"
+                        type="image/png"
                 />
                 <img
-                        src="logo.png"
-                        width="152"
-                        height="102"
+                        src="logo-light-320.png"
+                        srcset="logo-light-320.png 320w, logo-light-640.png 640w"
+                        sizes="100px"
+                        width="320"
+                        height="124"
                         alt="Jelma"
                 />
             </picture>
@@ -137,8 +144,8 @@
             <a href="index.html#expertise">Expertise</a>
             <a href="index.html#wie-we-zijn">Wie we zijn</a>
             <a href="index.html#aanpak">Aanpak</a>
-            <a href="index.html#contact">Contact</a>
         </div>
+        <a class="nav-cta" href="index.html#contact">Contact</a>
     </nav>
 </header>
 
@@ -322,8 +329,7 @@
 <footer class="site-footer">
     <div class="footer-inner">
         <div>
-            <strong>Jelma</strong> · © 2026 · Preventieadvies &amp;
-            softwareontwikkeling
+            <strong>Jelma BV</strong> · Torhout · BE0784.371.197 · © 2026
         </div>
         <div class="footer-links" aria-label="Juridische links">
             <a href="wettelijke-informatie.html"
