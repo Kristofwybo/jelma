@@ -3,6 +3,8 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="theme-color" content="#f6fafc" media="(prefers-color-scheme: light)"/>
+    <meta name="theme-color" content="#06151f" media="(prefers-color-scheme: dark)"/>
     <meta
             name="description"
             content="Jelma combineert preventieadvies met softwareontwikkeling."
@@ -110,19 +112,24 @@
     </script>
 </head>
 <body>
+<a class="skip-link" href="#top">Ga naar inhoud</a>
+
 <header class="site-header">
     <nav class="nav" aria-label="Hoofdnavigatie">
         <a class="brand" href="#top" aria-label="Jelma startpagina">
             <picture>
                 <source
-                        srcset="logo-320.webp 320w, logo-640.webp 640w"
-                        sizes="(max-width: 880px) 128px, 152px"
-                        type="image/webp"
+                        media="(prefers-color-scheme: dark)"
+                        srcset="logo-dark-320.png 320w, logo-dark-640.png 640w"
+                        sizes="100px"
+                        type="image/png"
                 />
                 <img
-                        src="logo.png"
-                        width="152"
-                        height="102"
+                        src="logo-light-320.png"
+                        srcset="logo-light-320.png 320w, logo-light-640.png 640w"
+                        sizes="100px"
+                        width="320"
+                        height="124"
                         alt="Jelma"
                 />
             </picture>
@@ -131,106 +138,140 @@
             <a href="#expertise">Expertise</a>
             <a href="#wie-we-zijn">Wie we zijn</a>
             <a href="#aanpak">Aanpak</a>
-            <a href="#contact">Contact</a>
         </div>
+        <a class="nav-cta" href="#contact">Contact</a>
     </nav>
 </header>
 
 <main id="top">
     <section class="hero">
         <div class="page-section hero-grid">
-            <div>
-                <picture>
-                    <source
-                            srcset="logo-320.webp 320w, logo-640.webp 640w"
-                            sizes="(max-width: 560px) 72vw, 320px"
-                            type="image/webp"
-                    />
-                    <img
-                            class="hero-logo"
-                            src="logo.png"
-                            width="320"
-                            height="213"
-                            alt="Jelma"
-                    />
-                </picture>
-                <p class="eyebrow">Consultancy door Jelma</p>
-                <p class="display-title">
-                    Jelma helpt organisaties vooruit
-                </p>
-                <h1>Preventieadvies en softwareontwikkeling</h1>
+            <div class="hero-intro">
+                <p class="eyebrow">Torhout · West- &amp; Oost-Vlaanderen · België</p>
+                <h1>
+                    Praktisch preventieadvies en
+                    <span class="accent-text">betrouwbare software</span>.
+                </h1>
                 <p class="lead">
-                    Jelma combineert preventieadvies met
-                    softwareontwikkeling. Persoonlijk, domeingericht en
-                    gebouwd voor oplossingen die in de praktijk werken.
+                    Lynn helpt bedrijven veiliger werken. Kristof ontwikkelt
+                    software voor energie, monitoring en IoT. Bij Jelma werk je
+                    rechtstreeks samen met de expert die je vraag aanpakt.
                 </p>
-                <div class="hero-actions">
-                    <a class="button button-primary" href="#contact"
-                    >Bespreek je vraag</a
-                    >
-                    <a class="button button-secondary" href="#expertise"
-                    >Bekijk expertise</a
-                    >
-                </div>
             </div>
 
-            <aside
-                    class="contact-panel"
-                    id="contact"
-                    aria-labelledby="contact-title"
-            >
-                <header>
-                    <h2 id="contact-title">Neem contact op</h2>
+            <div class="track-stack" aria-label="Kies een expertise">
+                <a
+                        class="track-card is-green"
+                        href="#expertise-preventie"
+                        aria-labelledby="track-preventie-title"
+                >
+                    <div class="track-head">
+                        <div class="track-title-group">
+                            <div class="icon-box" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                            d="M12 3l7 3v5c0 4.6-2.8 8.4-7 10-4.2-1.6-7-5.4-7-10V6l7-3z"
+                                            stroke="currentColor"
+                                            stroke-width="2"
+                                            stroke-linejoin="round"
+                                    />
+                                    <path
+                                            d="M8.8 12.2l2.1 2.1 4.5-5"
+                                            stroke="currentColor"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="track-label">Preventieadvies met Lynn</p>
+                                <h2 id="track-preventie-title">Preventieadvies &amp; veiligheid</h2>
+                            </div>
+                        </div>
+                        <span class="track-arrow" aria-hidden="true">&rarr;</span>
+                    </div>
                     <p>
-                        Vertel kort waar je hulp bij zoekt. We komen zo
-                        snel mogelijk bij je terug.
+                        Risicoanalyses, machineveiligheid, preventiebeleid en
+                        praktische opleidingen voor bedrijven in West- en
+                        Oost-Vlaanderen.
                     </p>
-                </header>
-                <form class="contact-form" id="contact-form">
-                    <div class="field">
-                        <label for="name">Naam</label>
-                        <input
-                                id="name"
-                                name="name"
-                                autocomplete="name"
-                        />
+                    <ul class="tags" aria-hidden="true">
+                        <li>Machineveiligheid</li>
+                        <li>Risicoanalyse</li>
+                        <li>ISO 45001</li>
+                    </ul>
+                </a>
+
+                <a
+                        class="track-card is-teal"
+                        href="#expertise-software"
+                        aria-labelledby="track-software-title"
+                >
+                    <div class="track-head">
+                        <div class="track-title-group">
+                            <div class="icon-box is-teal" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                            d="M4 17V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10"
+                                            stroke="currentColor"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                    />
+                                    <path
+                                            d="M2 17h20l-2 3H4l-2-3z"
+                                            stroke="currentColor"
+                                            stroke-width="2"
+                                            stroke-linejoin="round"
+                                    />
+                                    <path
+                                            d="M8 11h2m2 0h4M8 14h5"
+                                            stroke="currentColor"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                    />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="track-label">Softwareontwikkeling met Kristof</p>
+                                <h2 id="track-software-title">Software voor energie &amp; IoT</h2>
+                            </div>
+                        </div>
+                        <span class="track-arrow" aria-hidden="true">&rarr;</span>
                     </div>
-                    <div class="field">
-                        <label for="email">E-mail</label>
-                        <input
-                                id="email"
-                                name="email"
-                                type="email"
-                                autocomplete="email"
-                        />
-                    </div>
-                    <div class="field">
-                        <label for="phone">Telefoon</label>
-                        <input
-                                id="phone"
-                                name="phone"
-                                type="tel"
-                                autocomplete="tel"
-                        />
-                    </div>
-                    <div class="field">
-                        <label for="message">Bericht</label>
-                        <textarea
-                                id="message"
-                                name="message"
-                        ></textarea>
-                    </div>
-                    <p
-                            class="form-message"
-                            id="form-message"
-                            role="status"
-                            aria-live="polite"
-                    ></p>
-                    <button class="submit-button" type="submit">
-                        Verstuur bericht
-                    </button>
-                </form>
-            </aside>
+                    <p>
+                        Backendontwikkeling, monitoring- &amp; EMS-platformen,
+                        cloudinfrastructuur en het testen van embedded software
+                        en voertuigsystemen.
+                    </p>
+                    <ul class="tags" aria-hidden="true">
+                        <li>EMS &amp; IoT</li>
+                        <li>Backend &amp; cloud</li>
+                        <li>HIL / SIL</li>
+                    </ul>
+                </a>
+            </div>
+
+            <div class="hero-cta-block">
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#contact">Bespreek je vraag</a>
+                    <a class="button button-secondary" href="#wie-we-zijn">Maak kennis met ons</a>
+                </div>
+                <ul class="trust-strip" aria-label="Kernkwalificaties">
+                    <li>
+                        <span class="trust-dot" aria-hidden="true"></span>
+                        Preventieadviseur niveau 2
+                    </li>
+                    <li>
+                        <span class="trust-dot" aria-hidden="true"></span>
+                        Certified Expert Machinery Safety
+                    </li>
+                    <li>
+                        <span class="trust-dot is-teal" aria-hidden="true"></span>
+                        Industrieel ingenieur · EMS &amp; IoT
+                    </li>
+                </ul>
+            </div>
         </div>
     </section>
 
@@ -240,22 +281,17 @@
                 <p class="eyebrow">Twee expertises</p>
                 <h2>Advies en ontwikkeling met technische voeling</h2>
                 <p>
-                    Jelma is klein en hands-on. Je werkt rechtstreeks
-                    met de mensen die de inhoud begrijpen, de risico's
-                    zien en de oplossing mee bouwen.
+                    Jelma is klein en hands-on. Je werkt rechtstreeks met de
+                    mensen die de inhoud begrijpen, de risico's zien en de
+                    oplossing mee bouwen. Open een onderdeel voor meer detail.
                 </p>
             </div>
 
             <div class="expertise-grid">
-                <article class="expertise">
+                <article class="expertise is-green" id="expertise-preventie">
                     <div class="expertise-top">
                         <div class="icon-box" aria-hidden="true">
-                            <svg
-                                    width="26"
-                                    height="26"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                            >
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
                                 <path
                                         d="M12 3l7 3v5c0 4.6-2.8 8.4-7 10-4.2-1.6-7-5.4-7-10V6l7-3z"
                                         stroke="currentColor"
@@ -275,96 +311,76 @@
                             <h3>Preventieadvies</h3>
                             <p>
                                 Praktische ondersteuning voor veilige
-                                werkomgevingen, met advies dat
-                                toepasbaar blijft op de werkvloer.
+                                werkomgevingen, met advies dat toepasbaar blijft
+                                op de werkvloer.
                             </p>
                         </div>
                     </div>
-                    <ul
-                            class="tags"
-                            aria-label="Preventieadvies diensten"
-                    >
+
+                    <ul class="tags" aria-label="Preventieadvies specialisaties">
                         <li>Machineveiligheid</li>
                         <li>Risicoanalyse</li>
-                        <li>Preventiemaatregelen</li>
+                        <li>Preventiebeleid</li>
                         <li>Werkpostadvies</li>
-                        <li>Persoonlijke beschermingsmiddelen</li>
+                        <li>PBM's</li>
                     </ul>
 
-                    <ul
-                            class="service-list"
-                            aria-label="Preventieadvies in de praktijk"
-                    >
-                        <li>
-                            <h4>Risicoanalyse en preventiebeleid</h4>
+                    <div class="accordion-list" aria-label="Preventieadvies in de praktijk">
+                        <details open>
+                            <summary>Risicoanalyse en preventiebeleid</summary>
                             <ul>
                                 <li>
-                                    Uitvoeren van risicoanalyses in
-                                    productie-, kantoor- en logistieke
-                                    omgevingen.
+                                    Uitvoeren van risicoanalyses in productie-,
+                                    kantoor- en logistieke omgevingen.
                                 </li>
                                 <li>
-                                    Opstellen en opvolgen van het
-                                    globaal preventieplan en jaarlijks
-                                    actieplan.
+                                    Opstellen en opvolgen van het globaal
+                                    preventieplan en jaarlijks actieplan.
                                 </li>
                                 <li>
-                                    Adviseren over maatregelen die
-                                    ongevallen, incidenten en
-                                    gezondheidsproblemen helpen
+                                    Adviseren over maatregelen die ongevallen,
+                                    incidenten en gezondheidsproblemen helpen
                                     voorkomen.
                                 </li>
                             </ul>
-                        </li>
-                        <li>
-                            <h4>
-                                Wettelijke ondersteuning en compliance
-                            </h4>
+                        </details>
+                        <details>
+                            <summary>Wettelijke ondersteuning en compliance</summary>
                             <ul>
                                 <li>
                                     Begeleiden bij de naleving van de
-                                    welzijnswetgeving en relevante
-                                    normen.
+                                    welzijnswetgeving en relevante normen.
                                 </li>
                                 <li>
-                                    Voorbereiden en ondersteunen van
-                                    inspecties of audits.
+                                    Voorbereiden en ondersteunen van inspecties
+                                    of audits.
                                 </li>
-                                <li>
-                                    Opstellen van procedures en
-                                    instructies.
-                                </li>
+                                <li>Opstellen van procedures en instructies.</li>
                             </ul>
-                        </li>
-                        <li>
-                            <h4>
-                                Ongevallenonderzoek en incidentenanalyse
-                            </h4>
+                        </details>
+                        <details>
+                            <summary>Ongevallenonderzoek en incidentenanalyse</summary>
                             <ul>
                                 <li>
                                     Onderzoeken van arbeidsongevallen en
                                     bijna-ongevallen.
                                 </li>
                                 <li>
-                                    Formuleren van corrigerende en
-                                    preventieve maatregelen.
+                                    Formuleren van corrigerende en preventieve
+                                    maatregelen.
                                 </li>
                                 <li>
-                                    Rapportage en opvolging om herhaling
-                                    te vermijden.
+                                    Rapportage en opvolging om herhaling te
+                                    vermijden.
                                 </li>
                             </ul>
-                        </li>
-                        <li>
-                            <h4>
-                                Ergonomie, veiligheid en welzijn op de
-                                werkvloer
-                            </h4>
+                        </details>
+                        <details>
+                            <summary>Ergonomie, veiligheid en welzijn op de werkvloer</summary>
                             <ul>
                                 <li>
-                                    Advies rond ergonomie,
-                                    werkpostinrichting en fysieke
-                                    belasting.
+                                    Advies rond ergonomie, werkpostinrichting en
+                                    fysieke belasting.
                                 </li>
                                 <li>
                                     Ondersteuning bij thema's zoals
@@ -376,56 +392,69 @@
                                     veiligheidsrondes.
                                 </li>
                             </ul>
-                        </li>
-                        <li>
-                            <h4>Opleiding en sensibilisering</h4>
+                        </details>
+                        <details>
+                            <summary>Opleiding en sensibilisering</summary>
                             <ul>
                                 <li>
-                                    Opmaken en geven van praktische
-                                    opleidingen en toolboxen.
+                                    Opmaken en geven van praktische opleidingen
+                                    en toolboxen.
                                 </li>
                                 <li>
-                                    Sensibiliseren van medewerkers rond
-                                    veilig gedrag en welzijn.
+                                    Sensibiliseren van medewerkers rond veilig
+                                    gedrag en welzijn.
                                 </li>
                                 <li>
-                                    Creëren van een veiligheidscultuur
-                                    die leeft in de organisatie.
+                                    Creëren van een veiligheidscultuur die leeft
+                                    in de organisatie.
                                 </li>
                             </ul>
-                        </li>
-                        <li>
-                            <h4>Begeleiding op maat</h4>
+                        </details>
+                        <details>
+                            <summary>Begeleiding op maat</summary>
                             <ul>
                                 <li>
-                                    Flexibele inzet voor korte,
-                                    afgebakende opdrachten of langdurige
-                                    ondersteuning.
+                                    Flexibele inzet voor korte, afgebakende
+                                    opdrachten of langdurige ondersteuning.
                                 </li>
                                 <li>
-                                    Versterking van interne
-                                    preventiediensten of volledige
-                                    ontzorging voor bedrijven zonder
+                                    Versterking van interne preventiediensten of
+                                    volledige ontzorging voor bedrijven zonder
                                     eigen preventieadviseur.
                                 </li>
                                 <li>
-                                    Hands-on advies, afgestemd op de
-                                    realiteit van jouw organisatie.
+                                    Hands-on advies, afgestemd op de realiteit
+                                    van jouw organisatie.
                                 </li>
                             </ul>
-                        </li>
-                    </ul>
+                        </details>
+                    </div>
+
+                    <div class="pillar-footer">
+                        <div class="pillar-owner">
+                            <img
+                                    src="lynn-delanote.webp"
+                                    width="36"
+                                    height="36"
+                                    loading="lazy"
+                                    decoding="async"
+                                    alt=""
+                            />
+                            <div>
+                                <strong>Lynn Delanote</strong>
+                                Preventieadviseur niveau 2
+                            </div>
+                        </div>
+                        <a class="text-link" href="lynn-delanote.html">
+                            Bekijk profiel &amp; diensten &rarr;
+                        </a>
+                    </div>
                 </article>
 
-                <article class="expertise">
+                <article class="expertise is-teal" id="expertise-software">
                     <div class="expertise-top">
-                        <div class="icon-box" aria-hidden="true">
-                            <svg
-                                    width="26"
-                                    height="26"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                            >
+                        <div class="icon-box is-teal" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
                                 <path
                                         d="M4 17V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10"
                                         stroke="currentColor"
@@ -449,252 +478,397 @@
                         <div>
                             <h3>Softwareontwikkeling</h3>
                             <p>
-                                Backendontwikkeling en infrastructuur
-                                voor monitoring- en EMS-toepassingen in
-                                de energiesector, met domeinkennis die
-                                helpt om technische systemen betrouwbaar
-                                te laten samenwerken.
+                                Backendontwikkeling en infrastructuur voor
+                                monitoring- en EMS-toepassingen in de
+                                energiesector, met domeinkennis voor betrouwbare
+                                technische systemen.
                             </p>
                         </div>
                     </div>
-                    <ul class="tags" aria-label="Software diensten">
-                        <li>Monitoring</li>
+
+                    <ul class="tags" aria-label="Software specialisaties">
+                        <li>Energiemonitoring</li>
                         <li>EMS</li>
                         <li>IoT</li>
                         <li>Backend</li>
-                        <li>Django</li>
-                        <li>Kubernetes</li>
-                        <li>Terraform</li>
-                        <li>Azure</li>
-                        <li>GCP</li>
+                        <li>Cloudinfrastructuur</li>
                     </ul>
 
-                    <ul
-                            class="service-list"
-                            aria-label="Softwareontwikkeling in de praktijk"
-                    >
-                        <li>
-                            <h4>Monitoring, EMS en energiedata</h4>
+                    <div class="accordion-list" aria-label="Softwareontwikkeling in de praktijk">
+                        <details open>
+                            <summary>Monitoring, EMS en energiedata</summary>
                             <ul>
                                 <li>
-                                    Backendsoftware voor monitoring,
-                                    sturing en energy management
-                                    systems.
+                                    Backendsoftware voor monitoring, sturing en
+                                    energy management systems.
                                 </li>
                                 <li>
-                                    Verwerken van meetgegevens uit
-                                    installaties, meters, gateways en
-                                    externe databronnen.
+                                    Verwerken van meetgegevens uit installaties,
+                                    meters, gateways en externe databronnen.
                                 </li>
                                 <li>
-                                    Koppelingen met IoT-platformen,
-                                    MQTT, RabbitMQ, cloudservices en
-                                    operationele tools.
+                                    Koppelingen met IoT-platformen, MQTT,
+                                    RabbitMQ, cloudservices en operationele
+                                    tools.
                                 </li>
                             </ul>
-                        </li>
-                        <li>
-                            <h4>Backend, data en infrastructuur</h4>
+                        </details>
+                        <details>
+                            <summary>Backend, data en infrastructuur</summary>
                             <ul>
                                 <li>
-                                    Django-backends, API's en
-                                    datamodellen voor toepassingen die
-                                    betrouwbaar moeten blijven draaien.
+                                    Django-backends, API's en datamodellen voor
+                                    toepassingen die betrouwbaar moeten blijven
+                                    draaien.
                                 </li>
                                 <li>
-                                    PostgreSQL en Redis voor opslag,
-                                    caching en verwerking van technische
-                                    data.
+                                    PostgreSQL en Redis voor opslag, caching en
+                                    verwerking van technische data.
                                 </li>
                                 <li>
-                                    Kubernetes, Terraform, Azure en GCP
-                                    voor herhaalbare deployments en
-                                    beheersbare infrastructuur.
+                                    Kubernetes, Terraform, Azure en GCP voor
+                                    herhaalbare deployments en beheersbare
+                                    infrastructuur.
                                 </li>
                             </ul>
-                        </li>
-                        <li>
-                            <h4>
-                                Automotive en embedded software testing
-                            </h4>
+                        </details>
+                        <details>
+                            <summary>Automotive en embedded software testing</summary>
                             <ul>
                                 <li>
-                                    Ervaring met calibration, model
-                                    based software design en
-                                    testomgevingen zoals HIL, PIL en
-                                    SIL.
+                                    Ervaring met calibration, model based
+                                    software design en testomgevingen zoals HIL,
+                                    PIL en SIL.
                                 </li>
                                 <li>
                                     Ondersteuning bij vehicle testing en
-                                    validatie van software in
-                                    high-performance sportwagens.
+                                    validatie van software in high-performance
+                                    sportwagens.
                                 </li>
                                 <li>
-                                    Brug tussen software, data en
-                                    fysieke installaties vanuit
-                                    praktijkervaring in energie en
-                                    automotive.
+                                    Brug tussen software, data en fysieke
+                                    installaties vanuit praktijkervaring in
+                                    energie en automotive.
                                 </li>
                             </ul>
-                        </li>
-                        <li>
-                            <h4>Prototypes en technische validatie</h4>
+                        </details>
+                        <details>
+                            <summary>Prototypes en technische validatie</summary>
                             <ul>
                                 <li>
-                                    Snel uitwerken van proof-of-concepts
-                                    om ideeën, databronnen of
-                                    integraties te testen.
+                                    Snel uitwerken van proof-of-concepts om
+                                    ideeën, databronnen of integraties te
+                                    testen.
                                 </li>
                                 <li>
-                                    Moderne AI-tools doelgericht
-                                    inzetten om analyse, ontwikkeling en
-                                    documentatie te versnellen.
+                                    Moderne AI-tools doelgericht inzetten om
+                                    analyse, ontwikkeling en documentatie te
+                                    versnellen.
                                 </li>
                                 <li>
                                     Meedenken met interne teams rond
-                                    architectuur, integraties en
-                                    technische haalbaarheid.
+                                    architectuur, integraties en technische
+                                    haalbaarheid.
                                 </li>
                             </ul>
-                        </li>
-                    </ul>
+                        </details>
+                    </div>
+
+                    <div class="pillar-footer">
+                        <div class="pillar-owner">
+                            <img
+                                    src="kristof-wybo.webp"
+                                    width="36"
+                                    height="36"
+                                    loading="lazy"
+                                    decoding="async"
+                                    alt=""
+                            />
+                            <div>
+                                <strong>Kristof Wybo</strong>
+                                Industrieel ingenieur automatisering
+                            </div>
+                        </div>
+                        <a
+                                class="text-link"
+                                href="#contact"
+                                data-contact-topic="Softwareontwikkeling"
+                        >
+                            Bespreek je softwareproject &rarr;
+                        </a>
+                    </div>
                 </article>
             </div>
         </div>
     </section>
 
-    <section class="section" id="wie-we-zijn">
+    <section class="section section-soft" id="wie-we-zijn">
         <div class="page-section">
             <div class="section-header">
                 <p class="eyebrow">Wie we zijn</p>
                 <h2>Twee profielen met technische praktijkervaring</h2>
                 <p>
-                    Jelma combineert preventieadvies en
-                    softwareontwikkeling vanuit directe ervaring met
-                    productie, automatisering en technische systemen.
+                    Jelma combineert preventieadvies en softwareontwikkeling
+                    vanuit directe ervaring met productie, automatisering en
+                    technische systemen.
                 </p>
             </div>
 
             <div class="people-grid">
                 <article class="person">
-                    <img
-                            class="person-photo"
-                            src="lynn-delanote.webp"
-                            width="112"
-                            height="112"
-                            alt="Lynn Delanote"
-                    />
-                    <div>
-                        <h3>Lynn Delanote</h3>
-                        <p class="person-role">
-                            Preventieadviseur niveau 2
-                        </p>
+                    <div class="person-header">
+                        <img
+                                class="person-photo"
+                                src="lynn-delanote.webp"
+                                width="84"
+                                height="84"
+                                loading="lazy"
+                                decoding="async"
+                                alt=""
+                        />
+                        <div>
+                            <h3>Lynn Delanote</h3>
+                            <p class="person-role">Preventieadviseur niveau 2</p>
+                            <span class="person-badge">Certified Expert Machinery Safety</span>
+                        </div>
                     </div>
                     <p>
-                        Lynn heeft meer dan 6 jaar werkervaring als
-                        interne preventieadviseur in een
-                        productieomgeving en is certified expert
-                        machinery safety.
+                        Meer dan 6 jaar ervaring als interne preventieadviseur
+                        in een grote productieomgeving met verschillende sites.
+                        Lynn vertaalt wetgeving en risicoanalyses naar concrete
+                        afspraken die werken voor medewerkers en leidinggevenden.
                     </p>
-                    <ul
-                            class="person-contact"
-                            aria-label="Links en contactgegevens Lynn Delanote"
-                    >
-                        <li>
-                            <a href="lynn-delanote.html"
-                            >Profiel Lynn Delanote</a
-                            >
-                        </li>
-                        <li>
-                            <a href="tel:+32478187514"
-                            >+32 478 18 75 14</a
-                            >
-                        </li>
-                        <li>
-                            <a href="mailto:lynn@jelma.be"
-                            >lynn@jelma.be</a
-                            >
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/lynn-delanote-45355689/"
-                            >LinkedIn-profiel</a
-                            >
-                        </li>
-                    </ul>
+                    <div class="person-footer">
+                        <a class="person-primary-link" href="lynn-delanote.html">
+                            Profiel bekijken
+                        </a>
+                        <ul
+                                class="person-secondary-links"
+                                aria-label="Contactgegevens Lynn Delanote"
+                        >
+                            <li><a href="tel:+32478187514">+32 478 18 75 14</a></li>
+                            <li><a href="mailto:lynn@jelma.be">lynn@jelma.be</a></li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/lynn-delanote-45355689/">
+                                    LinkedIn
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
                 </article>
 
                 <article class="person">
-                    <img
-                            class="person-photo"
-                            src="kristof-wybo.webp"
-                            width="112"
-                            height="112"
-                            alt="Kristof Wybo"
-                    />
-                    <div>
-                        <h3>Kristof Wybo</h3>
-                        <p class="person-role">
-                            Industrieel ingenieur automatisering
-                        </p>
+                    <div class="person-header">
+                        <img
+                                class="person-photo"
+                                src="kristof-wybo.webp"
+                                width="84"
+                                height="84"
+                                loading="lazy"
+                                decoding="async"
+                                alt=""
+                        />
+                        <div>
+                            <h3>Kristof Wybo</h3>
+                            <p class="person-role">Industrieel ingenieur automatisering</p>
+                            <span class="person-badge is-teal">Energie · EMS · IoT · Automotive</span>
+                        </div>
                     </div>
                     <p>
-                        Kristof werkt op het snijvlak van
-                        automatisering, softwareontwikkeling en
-                        energietoepassingen, met focus op backend, data,
-                        IoT en infrastructuur.
+                        Kristof werkt op het snijvlak van automatisering,
+                        softwareontwikkeling en energietoepassingen. Hij helpt
+                        technische teams met schaalbare backends, datakoppelingen
+                        en beheersbare cloudinfrastructuur.
                     </p>
-                    <ul
-                            class="person-contact"
-                            aria-label="Contactgegevens Kristof Wybo"
-                    >
-                        <li>
-                            <a href="mailto:kristof@jelma.be"
-                            >kristof@jelma.be</a
-                            >
-                        </li>
-                    </ul>
+                    <div class="person-footer">
+                        <a
+                                class="person-primary-link"
+                                href="#contact"
+                                data-contact-topic="Softwareontwikkeling"
+                        >
+                            Project bespreken
+                        </a>
+                        <ul
+                                class="person-secondary-links"
+                                aria-label="Contactgegevens Kristof Wybo"
+                        >
+                            <li><a href="mailto:kristof@jelma.be">kristof@jelma.be</a></li>
+                        </ul>
+                    </div>
                 </article>
             </div>
         </div>
     </section>
 
     <section class="section why-band" id="aanpak">
-        <div class="page-section why-grid">
+        <div class="page-section conversion-grid">
             <div>
-                <p class="eyebrow">Aanpak</p>
-                <h2>Rustige expertise, concrete vooruitgang</h2>
-                <p>
-                    Van gerichte korte opdrachten tot duurzame
-                    partnerships: wij bieden ondersteuning op maat van
-                    uw organisatie. U kiest de formule, wij zorgen voor
-                    expertise en ontzorging.
+                <p class="eyebrow">Aanpak &amp; contact</p>
+                <h2>Rechtstreeks samenwerken met de expert</h2>
+                <p class="conversion-lead">
+                    Van gerichte korte opdrachten tot tijdelijke versterking of
+                    duurzame samenwerking: jij kiest de formule, wij zorgen voor
+                    duidelijke afspraken en inhoudelijke vooruitgang.
                 </p>
+                <div class="principles">
+                    <article class="principle">
+                        <h3>Heldere start</h3>
+                        <p>
+                            We beginnen met een kort, vrijblijvend gesprek om je
+                            vraag, context en haalbare eerste stap scherp te
+                            stellen.
+                        </p>
+                    </article>
+                    <article class="principle">
+                        <h3>Flexibele inzet</h3>
+                        <p>
+                            Inzetbaar voor een afgebakende audit, risicoanalyse
+                            of prototype, of als structurele versterking van je
+                            interne preventie- of engineeringteam.
+                        </p>
+                    </article>
+                    <article class="principle">
+                        <h3>Pragmatisch opgeleverd</h3>
+                        <p>
+                            Van PBM-keuze tot Kubernetes-deployment: elke
+                            oplossing blijft helder gedocumenteerd, onderhoudbaar
+                            en bruikbaar voor de mensen die ermee werken.
+                        </p>
+                    </article>
+                </div>
+                <div class="direct-meta">
+                    <span>
+                        <strong>E-mail:</strong>
+                        <a href="mailto:info@jelma.be">info@jelma.be</a>
+                    </span>
+                    <span><strong>Regio:</strong> Torhout, West-Vlaanderen</span>
+                    <span><strong>Opvolging:</strong> Snel en rechtstreeks</span>
+                </div>
             </div>
-            <div class="principles">
-                <article class="principle">
-                    <h3>Persoonlijk en rechtstreeks</h3>
+
+            <aside
+                    class="contact-panel"
+                    id="contact"
+                    aria-labelledby="contact-title"
+            >
+                <header>
+                    <h3 id="contact-title">Neem contact op</h3>
                     <p>
-                        Geen lagen tussen vraag en uitvoering. Je
-                        spreekt met de expert die het werk mee draagt.
+                        Vertel kort waar je hulp bij zoekt. We komen zo snel
+                        mogelijk bij je terug.
                     </p>
-                </article>
-                <article class="principle">
-                    <h3>Technisch onderbouwd</h3>
-                    <p>
-                        Advies en software worden gemaakt met begrip
-                        voor installaties, processen, data en
-                        operationele beperkingen.
+                </header>
+                <form
+                        class="contact-form"
+                        id="contact-form"
+                        action="mailto:contactform@jelma.be"
+                        method="post"
+                        enctype="text/plain"
+                >
+                    <fieldset class="topic-fieldset">
+                        <legend class="topic-legend">Onderwerp</legend>
+                        <div class="topic-group">
+                            <div class="topic-option">
+                                <input
+                                        type="radio"
+                                        id="topic-algemeen"
+                                        name="topic"
+                                        value="Algemene vraag"
+                                        checked
+                                />
+                                <label for="topic-algemeen">Algemeen</label>
+                            </div>
+                            <div class="topic-option">
+                                <input
+                                        type="radio"
+                                        id="topic-preventie"
+                                        name="topic"
+                                        value="Preventieadvies"
+                                />
+                                <label for="topic-preventie">Preventieadvies</label>
+                            </div>
+                            <div class="topic-option">
+                                <input
+                                        type="radio"
+                                        id="topic-software"
+                                        name="topic"
+                                        value="Softwareontwikkeling"
+                                />
+                                <label for="topic-software">Software</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="name">Naam</label>
+                        <input
+                                id="name"
+                                name="name"
+                                autocomplete="name"
+                                placeholder="Voor- en achternaam"
+                        />
+                    </div>
+
+                    <p class="contact-requirement" id="contact-requirement">
+                        Vul minstens één contactgegeven in: je e-mailadres of
+                        telefoonnummer.
                     </p>
-                </article>
-                <article class="principle">
-                    <h3>Pragmatisch gebouwd</h3>
-                    <p>
-                        Van PBM-keuze tot Kubernetes deployment: de
-                        oplossing moet helder, onderhoudbaar en
-                        bruikbaar zijn.
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="email">E-mail</label>
+                            <input
+                                    id="email"
+                                    name="email"
+                                    type="email"
+                                    autocomplete="email"
+                                    aria-describedby="contact-requirement"
+                                    placeholder="naam@bedrijf.be"
+                            />
+                        </div>
+                        <div class="field">
+                            <label for="phone">Telefoon</label>
+                            <input
+                                    id="phone"
+                                    name="phone"
+                                    type="tel"
+                                    autocomplete="tel"
+                                    aria-describedby="contact-requirement"
+                                    placeholder="+32 ..."
+                            />
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Bericht</label>
+                        <textarea
+                                id="message"
+                                name="message"
+                                placeholder="Beschrijf kort je situatie, vraag of gewenste timing..."
+                        ></textarea>
+                    </div>
+
+                    <div class="form-status-region" role="status" aria-live="polite">
+                        <p class="form-message" id="form-message"></p>
+                    </div>
+
+                    <noscript>
+                        <p class="noscript-note">
+                            JavaScript staat uitgeschakeld. Stuur je vraag rechtstreeks naar
+                            <a href="mailto:contactform@jelma.be">contactform@jelma.be</a>.
+                        </p>
+                    </noscript>
+
+                    <button class="submit-button" type="submit">
+                        Verstuur bericht
+                    </button>
+
+                    <p class="form-privacy">
+                        We gebruiken je gegevens enkel om op je vraag te
+                        antwoorden (<a href="privacy.html">privacyverklaring</a>).
                     </p>
-                </article>
-            </div>
+                </form>
+            </aside>
         </div>
     </section>
 </main>
@@ -702,13 +876,10 @@
 <footer class="site-footer">
     <div class="footer-inner">
         <div>
-            <strong>Jelma</strong> · © 2026 · Preventieadvies &amp;
-            softwareontwikkeling
+            <strong>Jelma BV</strong> · Torhout · BE0784.371.197 · © 2026
         </div>
         <div class="footer-links" aria-label="Juridische links">
-            <a href="wettelijke-informatie.html"
-            >Wettelijke informatie</a
-            >
+            <a href="wettelijke-informatie.html">Wettelijke informatie</a>
             <a href="privacy.html">Privacy</a>
             <a href="cookies.html">Cookies</a>
         </div>

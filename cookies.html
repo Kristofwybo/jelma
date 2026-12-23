@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6fafc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#06151f" media="(prefers-color-scheme: dark)">
   <meta name="description" content="Cookieverklaring voor jelma.be.">
   <link rel="canonical" href="https://jelma.be/cookies.html" />
   <link rel="alternate" hreflang="nl-BE" href="https://jelma.be/cookies.html" />
@@ -15,14 +17,35 @@
   <link rel="stylesheet" href="legal.css">
 </head>
 <body>
+  <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
   <header class="header">
     <div class="bar">
-      <a class="brand" href="index.html">Jelma</a>
-      <a href="index.html#contact">Contact</a>
+      <a class="brand" href="index.html" aria-label="Jelma startpagina">
+        <picture>
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcset="logo-dark-320.png 320w, logo-dark-640.png 640w"
+            sizes="100px"
+            type="image/png"
+          />
+          <img
+            src="logo-light-320.png"
+            srcset="logo-light-320.png 320w, logo-light-640.png 640w"
+            sizes="100px"
+            width="320"
+            height="124"
+            alt="Jelma"
+          />
+        </picture>
+      </a>
+      <nav class="header-nav" aria-label="Navigatie">
+        <a href="index.html">Startpagina</a>
+        <a class="nav-cta" href="index.html#contact">Contact</a>
+      </nav>
     </div>
   </header>
 
-  <main>
+  <main id="inhoud">
     <h1>Cookies</h1>
     <h2>Gebruikt deze website cookies?</h2>
     <p>Jelma plaatst momenteel geen niet-essentiële cookies via deze website.</p>
@@ -36,8 +59,12 @@
 
   <footer class="footer">
     <div class="bar">
-      <span>© 2026 Jelma</span>
-      <a href="index.html">Terug naar jelma.be</a>
+      <span>© 2026 Jelma BV</span>
+      <div class="footer-links">
+        <a href="wettelijke-informatie.html">Wettelijke informatie</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="index.html">Terug naar jelma.be</a>
+      </div>
     </div>
   </footer>
 </body>

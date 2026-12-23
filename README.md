@@ -33,7 +33,8 @@ wettelijke-informatie.html  Legal information
 legal.css               Shared styles for the three policy pages
 robots.txt              Search crawler policy
 sitemap.xml             Public URL sitemap
-*.webp / *.png          Images and logos
+logo-light-*.png / logo-dark-*.png  Cropped light & dark header logos
+*.webp / *.png          Portraits, social assets, and source logo
 CNAME                   GitHub Pages domain (jelma.be)
 ```
 
