@@ -24,6 +24,11 @@ function initContactForm() {
         }
     }
 
+    const initialTopic = new URLSearchParams(window.location.search).get("topic");
+    if (initialTopic) {
+        selectTopic(initialTopic);
+    }
+
     document.querySelectorAll("[data-contact-topic]").forEach((trigger) => {
         trigger.addEventListener("click", () => {
             selectTopic(trigger.dataset.contactTopic);

@@ -655,33 +655,41 @@ div[id] {
     font-size: 0.96rem;
 }
 
-.accordion-list {
+.accordion-list,
+.faq-list {
     display: grid;
     border-top: 1px solid var(--line);
 }
 
-.accordion-list details {
+.accordion-list details,
+.faq-list details {
     border-bottom: 1px solid var(--line);
 }
 
-.accordion-list summary {
+.accordion-list summary,
+.faq-list summary {
     list-style: none;
     cursor: pointer;
-    padding: 14px 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
     color: var(--blue-950);
-    font-size: 0.97rem;
     font-weight: 700;
 }
 
-.accordion-list summary::-webkit-details-marker {
+.accordion-list summary {
+    padding: 14px 0;
+    gap: 12px;
+    font-size: 0.97rem;
+}
+
+.accordion-list summary::-webkit-details-marker,
+.faq-list summary::-webkit-details-marker {
     display: none;
 }
 
-.accordion-list summary::after {
+.accordion-list summary::after,
+.faq-list summary::after {
     content: "+";
     flex: 0 0 auto;
     font-size: 1.2rem;
@@ -690,7 +698,8 @@ div[id] {
     color: var(--teal-text);
 }
 
-.accordion-list details[open] summary::after {
+.accordion-list details[open] summary::after,
+.faq-list details[open] summary::after {
     content: "−";
 }
 
@@ -1288,15 +1297,18 @@ div[id] {
 
 .profile-contact {
     justify-content: stretch;
+    align-items: stretch;
 }
 
 .profile-contact li {
     flex: 1 1 140px;
+    display: flex;
 }
 
 .profile-contact a {
     justify-content: center;
     width: 100%;
+    text-align: center;
 }
 
 .profile-content-grid {
@@ -1381,6 +1393,44 @@ div[id] {
     margin-bottom: 0;
     color: var(--muted);
     font-size: 0.95rem;
+}
+
+.profile-faq-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1fr);
+    gap: 44px;
+    align-items: start;
+}
+
+.profile-faq-grid > * {
+    min-width: 0;
+}
+
+.profile-faq-grid h2 {
+    margin-bottom: 12px;
+    color: var(--blue-950);
+    font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+}
+
+.profile-faq-grid .faq-intro {
+    margin-bottom: 0;
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.faq-list summary {
+    padding: 18px 0;
+    gap: 16px;
+    font-size: 1.02rem;
+}
+
+.faq-list p {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 0.96rem;
+    line-height: 1.62;
 }
 
 .profile-cta {
@@ -1490,6 +1540,7 @@ div[id] {
 
     .profile-hero-grid,
     .profile-content-grid,
+    .profile-faq-grid,
     .profile-cta,
     .expertise-grid,
     .people-grid,

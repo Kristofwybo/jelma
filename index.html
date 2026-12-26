@@ -7,24 +7,36 @@
     <meta name="theme-color" content="#06151f" media="(prefers-color-scheme: dark)"/>
     <meta
             name="description"
-            content="Jelma combineert preventieadvies met softwareontwikkeling."
+            content="Jelma uit Torhout biedt freelance preventieadvies in West- en Oost-Vlaanderen en ontwikkelt software voor energie, monitoring en IoT. Rechtstreeks met de expert."
     />
     <link rel="canonical" href="https://jelma.be/"/>
     <link rel="alternate" hreflang="nl-BE" href="https://jelma.be/"/>
+    <link rel="alternate" hreflang="x-default" href="https://jelma.be/"/>
     <meta property="og:type" content="website"/>
     <meta property="og:url" content="https://jelma.be/"/>
     <meta
             property="og:title"
-            content="Jelma | Preventieadvies &amp; softwareontwikkeling voor energie"
+            content="Jelma | Preventieadvies &amp; software voor energie en IoT"
     />
     <meta
             property="og:description"
-            content="Jelma combineert preventieadvies met softwareontwikkeling. Persoonlijk, domeingericht en gebouwd voor oplossingen die in de praktijk werken."
+            content="Freelance preventieadvies niveau 2 in West- en Oost-Vlaanderen en betrouwbare backend- &amp; EMS-software voor energie en IoT."
     />
-    <meta property="og:image" content="https://jelma.be/logo-640.webp"/>
+    <meta property="og:image" content="https://jelma.be/og-image.jpg"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta property="og:image:alt" content="Jelma — Praktisch preventieadvies en betrouwbare software"/>
     <meta property="og:locale" content="nl_BE"/>
     <meta property="og:site_name" content="Jelma"/>
-    <title>Jelma | Preventieadvies &amp; software voor energie</title>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Jelma | Preventieadvies &amp; software voor energie en IoT"/>
+    <meta
+            name="twitter:description"
+            content="Freelance preventieadvies niveau 2 in West- en Oost-Vlaanderen en betrouwbare backend- &amp; EMS-software voor energie en IoT."
+    />
+    <meta name="twitter:image" content="https://jelma.be/og-image.jpg"/>
+    <meta name="twitter:image:alt" content="Jelma — Praktisch preventieadvies en betrouwbare software"/>
+    <title>Jelma | Preventieadvies &amp; software voor energie en IoT</title>
     <link
             rel="icon"
             type="image/png"
@@ -43,69 +55,119 @@
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
-            "@type": "Organization",
-            "@id": "https://jelma.be/#organization",
-            "name": "Jelma",
-            "legalName": "Jelma BV",
-            "url": "https://jelma.be/",
-            "logo": "https://jelma.be/logo-640.webp",
-            "description": "Jelma combineert preventieadvies rond PBM's en machineveiligheid met softwareontwikkeling voor de energiesector.",
-            "email": "info@jelma.be",
-            "vatID": "BE0784.371.197",
-            "taxID": "0784.371.197",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "Oude Wijnendalestraat 26",
-                "postalCode": "8820",
-                "addressLocality": "Torhout",
-                "addressCountry": "BE"
-            },
-            "contactPoint": [
+            "@graph": [
                 {
-                    "@type": "ContactPoint",
-                    "contactType": "customer support",
+                    "@type": "WebSite",
+                    "@id": "https://jelma.be/#website",
+                    "url": "https://jelma.be/",
+                    "name": "Jelma",
+                    "inLanguage": "nl-BE",
+                    "publisher": {
+                        "@id": "https://jelma.be/#organization"
+                    }
+                },
+                {
+                    "@type": "Organization",
+                    "@id": "https://jelma.be/#organization",
+                    "name": "Jelma",
+                    "legalName": "Jelma BV",
+                    "url": "https://jelma.be/",
+                    "logo": "https://jelma.be/logo-640.webp",
+                    "image": "https://jelma.be/og-image.jpg",
+                    "description": "Jelma combineert freelance preventieadvies (niveau 2, machineveiligheid, risicoanalyses) in West- en Oost-Vlaanderen met softwareontwikkeling voor energie, EMS, IoT en automotive testing.",
                     "email": "info@jelma.be",
-                    "availableLanguage": [
-                        "nl",
-                        "en"
-                    ]
-                }
-            ],
-            "founder": [
-                {
-                    "@id": "https://jelma.be/#lynn-delanote"
-                },
-                {
-                    "@id": "https://jelma.be/#kristof-wybo"
-                }
-            ],
-            "member": [
-                {
-                    "@type": "Person",
-                    "@id": "https://jelma.be/#lynn-delanote",
-                    "name": "Lynn Delanote",
-                    "url": "https://jelma.be/lynn-delanote.html",
-                    "image": "https://jelma.be/lynn-delanote.webp",
-                    "jobTitle": "Preventieadviseur niveau 2",
-                    "worksFor": {
-                        "@id": "https://jelma.be/#organization"
+                    "vatID": "BE0784.371.197",
+                    "taxID": "0784.371.197",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Oude Wijnendalestraat 26",
+                        "postalCode": "8820",
+                        "addressLocality": "Torhout",
+                        "addressRegion": "West-Vlaanderen",
+                        "addressCountry": "BE"
                     },
-                    "telephone": "+32478187514",
-                    "email": "lynn@jelma.be",
-                    "sameAs": [
-                        "https://www.linkedin.com/in/lynn-delanote-45355689/"
-                    ]
-                },
-                {
-                    "@type": "Person",
-                    "@id": "https://jelma.be/#kristof-wybo",
-                    "name": "Kristof Wybo",
-                    "jobTitle": "Industrieel ingenieur automatisering",
-                    "worksFor": {
-                        "@id": "https://jelma.be/#organization"
+                    "areaServed": [
+                        "Torhout",
+                        "West-Vlaanderen",
+                        "Oost-Vlaanderen",
+                        "Vlaanderen"
+                    ],
+                    "contactPoint": [
+                        {
+                            "@type": "ContactPoint",
+                            "contactType": "customer support",
+                            "email": "info@jelma.be",
+                            "availableLanguage": [
+                                "nl",
+                                "en"
+                            ]
+                        }
+                    ],
+                    "hasOfferCatalog": {
+                        "@type": "OfferCatalog",
+                        "name": "Jelma diensten",
+                        "itemListElement": [
+                            {
+                                "@type": "Offer",
+                                "itemOffered": {
+                                    "@type": "Service",
+                                    "@id": "https://jelma.be/lynn-delanote.html#service",
+                                    "name": "Freelance preventieadvies niveau 2 en machineveiligheid",
+                                    "url": "https://jelma.be/lynn-delanote.html"
+                                }
+                            },
+                            {
+                                "@type": "Offer",
+                                "itemOffered": {
+                                    "@type": "Service",
+                                    "@id": "https://jelma.be/kristof-wybo.html#service",
+                                    "name": "Softwareontwikkeling voor energie, IoT en technische systemen",
+                                    "url": "https://jelma.be/kristof-wybo.html"
+                                }
+                            }
+                        ]
                     },
-                    "image": "https://jelma.be/kristof-wybo.webp",
-                    "email": "kristof@jelma.be"
+                    "founder": [
+                        {
+                            "@id": "https://jelma.be/lynn-delanote.html#lynn-delanote"
+                        },
+                        {
+                            "@id": "https://jelma.be/kristof-wybo.html#kristof-wybo"
+                        }
+                    ],
+                    "member": [
+                        {
+                            "@type": "Person",
+                            "@id": "https://jelma.be/lynn-delanote.html#lynn-delanote",
+                            "name": "Lynn Delanote",
+                            "url": "https://jelma.be/lynn-delanote.html",
+                            "image": "https://jelma.be/lynn-delanote.webp",
+                            "jobTitle": "Preventieadviseur niveau 2",
+                            "worksFor": {
+                                "@id": "https://jelma.be/#organization"
+                            },
+                            "telephone": "+32478187514",
+                            "email": "lynn@jelma.be",
+                            "sameAs": [
+                                "https://www.linkedin.com/in/lynn-delanote-45355689/"
+                            ]
+                        },
+                        {
+                            "@type": "Person",
+                            "@id": "https://jelma.be/kristof-wybo.html#kristof-wybo",
+                            "name": "Kristof Wybo",
+                            "url": "https://jelma.be/kristof-wybo.html",
+                            "jobTitle": "Industrieel ingenieur automatisering",
+                            "worksFor": {
+                                "@id": "https://jelma.be/#organization"
+                            },
+                            "image": "https://jelma.be/kristof-wybo.webp",
+                            "email": "kristof@jelma.be",
+                            "sameAs": [
+                                "https://www.linkedin.com/in/kristofwybo/"
+                            ]
+                        }
+                    ]
                 }
             ]
         }
@@ -413,7 +475,7 @@
                             </div>
                         </div>
                         <a class="text-link" href="lynn-delanote.html">
-                            Bekijk profiel &amp; diensten &rarr;
+                            Bekijk Lynns profiel &rarr;
                         </a>
                     </div>
                 </article>
@@ -556,12 +618,8 @@
                                 Industrieel ingenieur automatisering
                             </div>
                         </div>
-                        <a
-                                class="text-link"
-                                href="#contact"
-                                data-contact-topic="Softwareontwikkeling"
-                        >
-                            Bespreek je softwareproject &rarr;
+                        <a class="text-link" href="kristof-wybo.html">
+                            Bekijk Kristofs profiel &rarr;
                         </a>
                     </div>
                 </article>
@@ -642,24 +700,34 @@
                         </div>
                     </div>
                     <p>
-                        Kristof werkt op het snijvlak van automatisering,
-                        softwareontwikkeling en energietoepassingen. Hij helpt
-                        technische teams met schaalbare backends, datakoppelingen
+                        Meer dan 12 jaar ervaring op het snijvlak van
+                        automatisering, high-performance automotive en freelance
+                        softwareontwikkeling. Kristof helpt technische teams in
+                        energie en IoT met schaalbare backends, datakoppelingen
                         en beheersbare cloudinfrastructuur.
                     </p>
                     <div class="person-footer">
-                        <a
-                                class="person-primary-link"
-                                href="#contact"
-                                data-contact-topic="Softwareontwikkeling"
-                        >
-                            Project bespreken
+                        <a class="person-primary-link" href="kristof-wybo.html">
+                            Profiel bekijken
                         </a>
                         <ul
                                 class="person-secondary-links"
                                 aria-label="Contactgegevens Kristof Wybo"
                         >
+                            <li>
+                                <a
+                                        href="#contact"
+                                        data-contact-topic="Softwareontwikkeling"
+                                >
+                                    Project bespreken
+                                </a>
+                            </li>
                             <li><a href="mailto:kristof@jelma.be">kristof@jelma.be</a></li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/kristofwybo/">
+                                    LinkedIn
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </article>
